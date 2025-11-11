@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - …</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e1e2f;
+      color: #fff;
+      padding: 2rem 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    nav {
+      background: #2a2a40;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #00adb5;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    h2 {
+      color: #1e1e2f;
+      margin-bottom: 1rem;
+      border-left: 4px solid #00adb5;
+      padding-left: 10px;
+    }
+
+    .projects, .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #1e1e2f;
+      color: #ccc;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: #00adb5;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ш|а</h1>
+    <p>Asal's Portfolio</p>
+  </header>
+
+  <nav>
+    <a href="#about">Men haqimda</a>
+    <a href="#projects">Loyihalarim</a>
+    <a href="#skills">Ko‘nikmalarim</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <section id="about">
+    <h2>Men haqimda</h2>
+    <p>  Hello, I'm Shavkatova Asaloy. I'm currently studying IT and I'm a young designer.
+        I've been working in IT for 2 years. 
+        I study IT Park in SHAVAT. 
+     </p>
+  </section>
+
+  <section id="projects">
+    <h2>Loyihalarim</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Galereya</h3>
+        <p>Rasmlar albomi</p>
+      </div>
+      <div class="card">
+        <h3>Travel web page</h3>
+        <p>o'zbekistonga sayohat haqida</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Ko‘nikmalarim</h2>
+    <div class="skills">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">GitHub</div>
+      <div class="card">Figma</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Aloqa</h2>
+    <p>Email:<a href="mailto:…">asaloyaxv@gmail.com</a></p>
+    <p>Telefon: xx-xxx-xx-xx</p>
+    <p>Ijtimoiy tarmoqlar(Github):<a href="mailto:…">asaloyaxv</a></p>
+    <footer>
+      <a href="…">Instagram</a> |
+      <a href="…">LinkedIn</a> |
+      <a href="…">GitHub</a>
+    </footer>
+  </section>
+
+</body>
+</html>
